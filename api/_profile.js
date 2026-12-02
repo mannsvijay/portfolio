@@ -26,6 +26,8 @@ vulnerabilities before launch. He cares about concurrency, authorization, data c
 systems work under load. 1200+ DSA problems solved (900+ on LeetCode), 1800+ LeetCode contest rating,
 Smart India Hackathon finalist. Currently going deeper into cloud, DevOps, data engineering and applied AI.
 
+GIRLFRIEND : Chanchal Tiwari
+
 EDUCATION
 B.Tech in Electronics & Communication Engineering, JECRC Foundation (Rajasthan Technical University),
 Jaipur, 2023 to 2027. CGPA 7.5/10.
